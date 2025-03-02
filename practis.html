@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+  
+  <div id="places-container">
+    <ul>
+      <li>Sundarban</li>
+      <li>Bandarban</li>
+      <li>Coxs Bazar</li>
+      <li>Saint Martin</li>
+    </ul>
+  </div>
+  <script>
+    
+    // const placesContainer =document.getElementById('places-container');
+    // console.log(placesContainer);
+    // console.log(placesContainer.childNodes);
+    // console.log(placesContainer.firstChild);
+
+    const li =document.createElement('li');
+    li.innerText='Brand New Place to go';
+    const placesUL = document.querySelector('#places-container ul');
+    placesUL.appendChild(li);
+
+
+  </script>
+
+</body>
+</html>

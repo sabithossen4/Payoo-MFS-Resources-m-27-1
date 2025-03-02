@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.23/dist/full.min.css" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-800" >
+ <section class=" mx-w-md min-h-screen mx-auto py-6 bg-gray-200">
+  <header>
+    <nav class="flex justify-around items-center">  
+      <img class="w-16" src="./assets/Group.png" alt="">
+      <div>
+        <h1 class="text-3xl font-bold ">$ <span id="main-balance">4500</span></h1>
+        <p class="border rounded p-1">available balance</p>
+      </div>
+      <button>logout</button>
+    </nav>
+    <section class="mt-10">
+      <h1 class="text-2xl font-bold mb-2">Welcome to Payooo!</h1>
+      <p>Dolor sit amet consectetur adipisicing elit. Ab temporibus quia obcaecati tempore similique nemo illum voluptatem amet iure qui.</p>
+
+      <div class="cards grid grid-cols-3 mt-14 p-2 ">
+
+        <div class="box cursor-pointer border p-4 text-center rounded-sm">
+          <img class="w8 mx-auto" src="./assets/wallet1.png" alt="">
+          <h3>Add Money</h3>
+        </div>
+
+        <div class="box cursor-pointer border p-4 text-center rounded-sm">
+          <img class="w8 mx-auto" src="./assets/money1.png" alt="">
+          <h3>Cash out</h3>
+        </div>
+
+        <div class="box cursor-pointer border p-4 text-center rounded-sm">
+          <img class="w8 mx-auto" src="./assets/wallet1.png" alt="">
+          <h3>Bonus</h3>
+        </div>
+
+        <div class="box cursor-pointer border p-4 text-center rounded-sm">
+          <img class="w8 mx-auto" src="./assets/wallet1.png" alt="">
+          <h3>Transfer money</h3>
+        </div>
+
+        <div class="box cursor-pointer border p-4 text-center rounded-sm">
+          <img class="w8 mx-auto" src="./assets/wallet1.png" alt="">
+          <h3>Get Bonus</h3>
+        </div>
+
+        <div class="box cursor-pointer border p-4 text-center rounded-sm">
+          <img class="w8 mx-auto" src="./assets/wallet1.png" alt="">
+          <h3>transaction history</h3>
+        </div>
+
+
+        
+      </div>
+      
+      <section>
+        <h2 class="text-center">Add money</h2>
+        <div class="">
+          <div class="hero-content flex-col lg:flex-row-reverse">
+        
+            <div class="card w-full max-w-sm shrink-0 shadow-2xl">
+              <form class="card-body">
+                <legend>Select Bank</legend>
+                <select class="select w-full max-w-xs">
+                  <option disabled selected>Select Bank</option>
+                  
+                  <option value="Bkash">Bkash</option>
+                  <option value="nagad">nagad</option>
+                  <option value="DBBL">DBBL</option>
+                  
+                </select>
+
+                  <div class="form-control">
+            <label class="label">
+              <span class="label-text">Acount Number</span>
+            </label>
+            <input id="acount-number" type="number" placeholder="number" class="input input-bordered" required />
+            <label class="label">
+              <span class="label-text">Amount</span>
+            </label>
+            <input id="amount" type="number" placeholder="type your amount" class="input input-bordered" required />
+          </div>
+
+          <div class="form-control">
+            <label class="label">
+              <span class="label-text">Pin</span>
+            </label>
+            <input id="pin" type="text" placeholder="type your pin" class="input input-bordered" required />
+            <label class="label">
+              <a href="#" class="label-text-alt link link-hover">Forgot password?</a>
+            </label>
+          </div>
+                <div class="form-control mt-6">
+                  <button id="add-money" class="btn border-none btn-neutral bg-blue-700">Add Money</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+  </header>
+ </section>
+ 
+ <script src="./script/addMoney.js"></script>
+ <script src="./script/recap.js"></script>
+</body>
+</html>
